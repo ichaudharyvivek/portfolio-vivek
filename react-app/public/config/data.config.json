@@ -1,0 +1,237 @@
+{
+  "meta": {
+    "author": "Vivek Chaudhary",
+    "email": "chaudhary.vivekera@gmail.com",
+    "phone": "(+91) 8779250187",
+    "location": "Ulwe, Navi-Mumbai, MH, 410206",
+    "socials": [
+      {
+        "name": "Github",
+        "href": "https://github.com/ichaudharyvivek"
+      },
+      {
+        "name": "Instagram",
+        "href": "#"
+      },
+      {
+        "name": "LinkedIn",
+        "href": "https://www.linkedin.com/in/ichaudharyvivek/"
+      }
+    ]
+  },
+  "content": {
+    "home": {
+      "title": "Vivek Chaudhary.",
+      "keywords": [
+        "Developer.",
+        "Student.",
+        "Freelancer.",
+        "Creator."
+      ],
+      "ctaPrimary": {
+        "label": "Get in touch",
+        "href": "/contact"
+      },
+      "ctaSecondary": {
+        "label": "Download resume",
+        "href": "https://drive.google.com/file/d/1Ri2trWYhLRdzM82yPJiEJ6lTMks4prRT/view?usp=sharing"
+      }
+    },
+    "about": {
+      "intro": {
+        "title": "I'm Vivek Chaudhary.",
+        "subtitle": "I build things for the web.",
+        "bio": "I'm a software engineer based in Mumbai, MH specializing in building (and occasionally designing) exceptional websites, applications and everything in between.",
+        "resume": {
+          "label": "Download resume",
+          "href": "https://drive.google.com/file/d/1Ri2trWYhLRdzM82yPJiEJ6lTMks4prRT/view?usp=sharing"
+        }
+      },
+      "skills": [
+        {
+          "name": "HTML5",
+          "value": 90
+        },
+        {
+          "name": "CSS3",
+          "value": 80
+        }
+      ],
+      "services": [
+        {
+          "icon": "/path/to/svg/icon.svg",
+          "title": "Landing Pages",
+          "description": "Print creatives, photoshop and many more. From design to development I'll help with all of it."
+        },
+        {
+          "icon": "/path/to/svg/icon.svg",
+          "title": "Startups and Services",
+          "description": "Want an intriguing, thought provoking website for your startup? Don't worry I got you covered!"
+        },
+        {
+          "icon": "/path/to/svg/icon.svg",
+          "title": "Web Applications",
+          "description": "Complete solution from design, development & testing to hosting and deployment with full transparency."
+        }
+      ]
+    },
+    "resume": {
+      "education": [
+        {
+          "institute": "Ramrao Adik Institute of Technology",
+          "degree": "B.E. in Electronics and Telecommunication Engineering",
+          "details": {
+            "cgpa": "8.27",
+            "graduated": "May 2021",
+            "location": "Nerul, Navi-Mumbai"
+          }
+        },
+        {
+          "institute": "Amrita Vidalayam",
+          "degree": "Class XII - Science (PCM)",
+          "details": {
+            "percentage": "84%",
+            "graduated": "June 2017",
+            "location": "Juinagar, Navi-Mumbai"
+          }
+        },
+        {
+          "institute": "Amrita Vidalayam",
+          "degree": "Class X",
+          "details": {
+            "percentage": "79.8%",
+            "graduated": "June 2015",
+            "location": "Juinagar, Navi-Mumbai"
+          }
+        }
+      ],
+      "experience": [
+        {
+          "company": "Safe Security",
+          "role": "Software Engineer - Inputs",
+          "startDate": "May 2025",
+          "bullets": [
+            "Core backend contributor to SIGMA, a Go-based platform replacing 3 legacy services; implemented scalable APIs and event-driven workflows enabling 10M asset scale and processing of 50M findings.",
+            "Designed and delivered end-to-end reporting architecture (Go + RabbitMQ + Snowflake), enabling filtered exports from multi-million datasets via event-driven processing and S3 delivery.",
+            "Delivered 5+ epics end-to-end across backend services and shared libraries, including customer-facing features and platform-level components used across teams.",
+            "Led performance initiative for SIGMA P0 APIs; introduced load testing and refactored critical paths using clean architecture, reducing average API latency by 20% under peak workloads."
+          ]
+        },
+        {
+          "company": "Veeva Systems",
+          "role": "Software Engineer - Platform",
+          "startDate": "May 2025",
+          "bullets": [
+            "Implemented backend services using Java (Spring Boot) and PostgreSQL for internal tools used by 50+ engineers, improving developer productivity by 30%.",
+            "Redesigned 'Triage Tool' an automated testing and debugging platform, into a dual-server setup on AWS, improving performance under peak load and ensuring high availability.",
+            "Delivered 10+ production features and resolved 5+ high-priority defects across the company's internal tools, improving system stability and user experience.",
+            "Developed and optimized 25+ Jenkins pipelines supporting multi-service CI/CD workflows, introducing automation and validation checks that reduced deployment time by 25%."
+          ]
+        }
+      ],
+      "skills": [
+        {
+          "title": "Languages",
+          "items": [
+            "HTML5",
+            "CSS3",
+            "JavaScript(ES6)",
+            "Python3",
+            "C++",
+            "NoSQL",
+            "SQL"
+          ]
+        },
+        {
+          "title": "Technologies",
+          "items": [
+            "AWS",
+            "React/Redux",
+            "Node.js",
+            "Git",
+            "Express",
+            "MongoDB",
+            "Postman",
+            "REST APIs"
+          ]
+        },
+        {
+          "title": "Concepts",
+          "items": [
+            "Object Oriented Programming",
+            "Ajax",
+            "Agile(Scrum)",
+            "Web App Development",
+            "Unix",
+            "DevOps",
+            "CD/CI"
+          ]
+        }
+      ]
+    },
+    "work": {
+      "featured": [
+        {
+          "title": "DevCamper API",
+          "description": "Developed fully functional large scale API to handle over hundred request per minute by using Node.js as backend server.",
+          "tech": [
+            "Node.js",
+            "Postman",
+            "MongoDB"
+          ],
+          "githubUrl": "https://github.com/ChaudharyVivek22/devcamper_api",
+          "featured": true
+        },
+        {
+          "title": "Covid-19 Tracker React",
+          "description": "Developed a single page web application which records and displays number of covid cases around the globe using React as a frontend framework.",
+          "tech": [
+            "React",
+            "Chart.js",
+            "Material UI"
+          ],
+          "githubUrl": "https://github.com/ChaudharyVivek22/covid19-tracker-react",
+          "featured": true
+        },
+        {
+          "title": "React Keeper App",
+          "description": "Simple Notes taking App inspired by Google Keep, built with React. Style dependencies from Material UI.",
+          "tech": [
+            "React",
+            "JavaScript",
+            "Material UI"
+          ],
+          "githubUrl": "https://github.com/ChaudharyVivek22/react-keeper-app",
+          "featured": true
+        }
+      ],
+      "other": [
+        {
+          "title": "Node.js GeoJson App",
+          "description": "Developed a geo-location app which helps users to find stores near their area which is displayed on a map.",
+          "tech": [
+            "Node.js",
+            "Mapquest API",
+            "MongoDB"
+          ],
+          "githubUrl": "https://github.com/ChaudharyVivek22/GeoJSON-Node.js"
+        },
+        {
+          "title": "Coronasafe Engineering Fellowship",
+          "description": "Contributed to open source projects during the fellowship.",
+          "tech": [],
+          "githubUrl": "https://github.com/ChaudharyVivek22/coronasafe_engg_fellowship"
+        }
+      ],
+      "archiveLink": "https://github.com/ChaudharyVivek22"
+    },
+    "contact": {
+      "title": "Message Me",
+      "description": "Always available for freelance work if the right project comes along. Feel free to contact me!",
+      "ctaPrimary": {
+        "label": "Say Hello",
+        "mailto": "chaudhary.vivekera@gmail.com"
+      }
+    }
+  }
+}

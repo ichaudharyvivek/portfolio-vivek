@@ -1,0 +1,6 @@
+export { AboutPage } from './AboutPage'
+export { ContactPage } from './ContactPage'
+export { HomePage } from './HomePage'
+export { NotFoundPage } from './NotFoundPage'
+export { ResumePage } from './ResumePage'
+export { WorkPage } from './WorkPage'

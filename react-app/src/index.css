@@ -1,0 +1,157 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300..800&family=JetBrains+Mono:wght@400;500;700&display=swap");
+@import "tailwindcss";
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 100%;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  min-height: 100vh;
+  font-family: var(--font-sans);
+  font-weight: 400;
+  line-height: 1.5;
+  color: var(--color-foreground-default);
+  background-color: var(--color-background-default);
+  font-synthesis: none;
+}
+
+a,
+a:visited,
+a:hover {
+  text-decoration: none;
+}
+
+::selection {
+  background-color: var(--color-accent-default);
+  color: var(--color-background-subtle);
+}
+
+::-moz-selection {
+  background-color: var(--color-accent-default);
+  color: var(--color-background-subtle);
+}
+
+/* Animated Bar */
+.animated-bar {
+  display: block;
+  position: relative;
+  height: 4px;
+  width: 75px;
+  margin: 1.2em auto 2.5rem auto;
+  background-color: var(--color-accent-default);
+}
+
+.animated-bar::before,
+.animated-bar::after {
+  content: "";
+  width: 4px;
+  position: absolute;
+  top: 0;
+  height: 100%;
+  background-color: var(--color-background-default);
+  animation: barAnimation 3s linear infinite;
+}
+
+.animated-bar::before {
+  left: 8px;
+}
+
+.animated-bar::after {
+  left: 0;
+}
+
+@keyframes barAnimation {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(75px);
+  }
+}
+
+/* Splash Logo Animations */
+.splash-logo__hex {
+  stroke-dasharray: 1074;
+  stroke-dashoffset: -1074;
+  animation: splashDash 1s ease-out forwards;
+}
+
+.splash-logo__nm {
+  opacity: 0;
+  animation: splashFadeIn 0.5s ease-out 1.3s forwards;
+}
+
+@keyframes splashDash {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes splashFadeIn {
+  to {
+    opacity: 1;
+  }
+}
+
+/* Page transition */
+.page-transition {
+  position: fixed;
+  inset: 0;
+  z-index: 1001;
+  height: 100%;
+  width: 100%;
+  background-color: var(--color-background-subtle);
+}
+
+/* X button: top -100% → top 0 → top 100% (down, cover, down off) */
+.page-transition--from-top {
+  top: -100%;
+  transition: top var(--transition-slow);
+}
+
+.page-transition--from-top.is-active {
+  top: 0;
+}
+
+.page-transition--from-top.is-exiting {
+  top: 100%;
+}
+
+.page-transition--from-top.is-reset {
+  transition: none;
+}
+
+/* Nav: bottom -100% → bottom 0 → bottom 100% (up, cover, down off) */
+.page-transition--from-bottom {
+  top: auto;
+  bottom: -100%;
+  transition: bottom var(--transition-slow);
+}
+
+.page-transition--from-bottom.is-active {
+  top: 0;
+  bottom: 0;
+}
+
+.page-transition--from-bottom.is-exiting {
+  top: auto;
+  bottom: 100%;
+}
+
+.page-transition--from-bottom.is-reset {
+  transition: none;
+}

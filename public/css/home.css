@@ -1,0 +1,335 @@
+@import "global.css";
+@import "mobile_nav.css";
+
+/* ===================
+   Particles.js
+   =================== */
+
+#particles-js {
+  position: fixed;
+  margin: auto;
+  top: 0;
+  background-color: inherit;
+  height: 100%;
+  width: 100%;
+  z-index: -1;
+}
+
+/* ===================
+   Loading screen
+   =================== */
+
+.splash {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  z-index: 4;
+  top: 0;
+  left: 0;
+  display: none;
+  justify-content: center;
+  align-self: center;
+  background-color: var(--bg-dark);
+}
+
+.splash.fade-out {
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  visibility: collapse;
+  position: absolute;
+  top: 0;
+  left: 0;
+  display: flex;
+  justify-content: center;
+  align-self: center;
+  background-color: var(--bg-dark);
+  transition: all 0.5s;
+}
+
+#logo {
+  display: inline-block;
+  width: 7.5rem;
+  height: auto;
+  filter: drop-shadow(0 0 2px rgba(0, 158, 102, 0.5));
+}
+
+#logo.fade-out {
+  display: inline-block;
+  width: 0;
+  height: auto;
+  filter: drop-shadow(0 0 2px rgba(0, 158, 102, 0.5));
+  transition: var(--transition);
+}
+
+#logo #hex {
+  stroke-dasharray: 1074;
+  stroke-dashoffset: -1074;
+  animation: dash 1s var(--easing) forwards;
+}
+
+#logo #nm {
+  animation: fadeIn 0.5s var(--easing) 1.3s forwards;
+  opacity: 0;
+}
+
+@keyframes dash {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes fadeIn {
+  to {
+    opacity: 1;
+  }
+}
+
+/* ================
+   Navbar Menu
+   ================ */
+
+/* Logo  */
+nav.d-flex {
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav {
+  width: 100%;
+  padding: 1.5em 0;
+}
+
+#header__svg-logo {
+  width: 55px;
+  height: 55px;
+  stroke-width: 5px;
+  padding: 0;
+  margin: 0;
+  user-select: none;
+}
+
+/* SVG hover effect */
+.header__logo svg:hover {
+  -webkit-filter: drop-shadow(0 0 2px rgba(0, 158, 102, 0.5));
+  filter: drop-shadow(0 0 10px rgba(0, 158, 102, 0.7));
+}
+
+/* Desktop links */
+.header__links {
+  display: none;
+}
+
+.header__links a {
+  color: var(--slate);
+  font-family: var(--font-mono);
+  font-size: var(--fz-prompt);
+  transition: var(--transition);
+}
+
+.header__links a:not(:first-child) {
+  margin-left: 5em;
+}
+
+.header__links a:hover {
+  color: white;
+}
+
+/* ===================
+   Main Heading
+   =================== */
+
+main .d-flex {
+  color: white;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+}
+
+.main__heading {
+  width: fit-content;
+  margin: 0 auto;
+  font-family: var(--font-sans);
+}
+
+.main__heading h1 {
+  margin: 45% 0 0 0;
+  font-weight: var(--fw-bolder);
+  font-size: 2.2rem;
+  text-align: center;
+}
+
+.main__heading h3 {
+  text-align: center;
+  margin-top: 1em;
+  font-weight: var(--fw-bold);
+  font-size: var(--fz-sub-hd);
+}
+
+.main__heading .resume_link {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  z-index: 1;
+  margin-top: 1.5em;
+}
+.main__heading a {
+  margin: 0.75em;
+}
+
+/* Cursor inside the typewriter animation */
+.txt-type > .txt {
+  border-right: 0.1rem solid white;
+}
+
+/* ===============================
+   Footer for social and mail to
+   =============================== */
+#footer {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translate(-50%, 0);
+}
+
+.footer__social .icons {
+  margin: 0.5em 0;
+  padding: 0;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-evenly;
+}
+
+.icons a {
+  color: var(--slate);
+}
+
+.icons a:hover,
+.icons a:active {
+  color: var(--slate);
+}
+
+.icons svg {
+  width: 20px;
+  height: auto;
+}
+
+.icons li {
+  list-style-type: none;
+}
+
+footer p {
+  color: var(--slate);
+  text-align: center;
+  margin: 0 0 2em 0;
+  padding: 0;
+  font-family: var(--font-mono);
+  font-weight: var(--fw-light);
+  font-size: var(--fz-footer);
+}
+
+.footer__mail-mobile {
+  color: var(--slate);
+}
+
+/* This is hidden in mobile devices */
+.footer__mail {
+  display: none;
+}
+
+/* ===================
+   Media queries for 
+   desktop screens
+   =================== */
+
+@media (min-width: 651px) {
+  .header__links {
+    display: block;
+  }
+
+  .header__menu {
+    display: none;
+  }
+
+  .main__heading h1 {
+    margin: 35% 0 0 0;
+    font-size: var(--fz-hd);
+  }
+
+  /* Download links */
+  .main__heading .resume_link {
+    display: flex;
+    flex-direction: row;
+    margin-top: 1.5em;
+  }
+
+  .resume_link a:first-child {
+    margin-right: 3em;
+  }
+
+  /* Entire footer Rearranged */
+  #footer {
+    display: flex;
+    align-self: center;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-end;
+  }
+
+  .footer__social::after {
+    content: "";
+    display: block;
+    width: 1px;
+    height: 90px;
+    margin: 0 auto;
+    background-color: var(--slate);
+  }
+
+  #footer .footer__social ul {
+    margin-bottom: 1.5em;
+    display: block;
+    color: white;
+    list-style-type: none;
+  }
+
+  .footer__social ul li:not(:last-child) {
+    margin-bottom: 2em;
+  }
+
+  .icons li svg:hover {
+    stroke: var(--light-green);
+    transition: var(--transition);
+    transform: translateY(-3px);
+  }
+
+  .footer__mail {
+    display: block;
+  }
+
+  .footer__mail::after {
+    content: "";
+    display: block;
+    width: 1px;
+    height: 90px;
+    margin: 0 auto;
+    background-color: var(--slate);
+  }
+
+  .footer__mail a {
+    letter-spacing: 0.8px;
+    color: var(--slate);
+    padding: 1.5em 0;
+    font-family: var(--font-mono);
+    font-size: var(--fz-footer);
+    font-weight: var(--fw-light);
+    writing-mode: vertical-rl;
+    text-orientation: mixed;
+    transition: var(--transition);
+  }
+
+  .footer__mail a:hover {
+    color: var(--light-green);
+    transform: translateY(-4px);
+  }
+}
